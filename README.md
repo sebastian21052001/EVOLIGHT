@@ -1,7 +1,7 @@
 # EVOLIGHT – Front-end del e-commerce de iluminación LED
 
 **Evidencia:** GA7-220501096-AA4-EV03 – Componente front-end del proyecto formativo y proyectos de clase
-**Aprendiz:** Sebastián Muñoz Erazo – ADSO, ficha 3336134 – SENA
+**Grupo3:** Sebastián Muñoz Erazo- ivan Bernal – ADSO, ficha 3336134
 **Repositorio:** https://github.com/sebastian21052001/EVOLIGHT
 
 ## Descripción
@@ -33,21 +33,21 @@ confirmación de contraseña, precio mayor que cero y stock entero no negativo.
 ## Estructura del proyecto
 ```
 SEBASTIAN_MUNOZ_AA4_EV03/
-├── backend/                 Servicio Flask de registro/login (AA5-EV01)
-├── frontend/
-│   ├── index.html
-│   ├── vite.config.js       Proxy /api -> http://127.0.0.1:5000
-│   └── src/
-│       ├── main.jsx         Punto de entrada
-│       ├── App.jsx          Rutas de la aplicación
-│       ├── components/      Componentes reutilizables (barra, tarjeta, formulario...)
-│       ├── pages/           Páginas (Inicio, Catalogo, Carrito, AdminProductos...)
-│       ├── context/         Estado global: AuthContext y CarritoContext
-│       ├── services/        Comunicación con la API y CRUD de productos
-│       ├── data/            Datos iniciales del catálogo
-│       └── utils/           Funciones de formato
-├── enlace_repositorio.txt
-└── README.md
+── backend/                 Servicio Flask de registro/login (AA5-EV01)
+── frontend/
+│   ── index.html
+│   ── vite.config.js       Proxy /api -> http://127.0.0.1:5000
+│   ─ src/
+│       ── main.jsx         Punto de entrada
+│       ── App.jsx          Rutas de la aplicación
+│       ── components/      Componentes reutilizables (barra, tarjeta, formulario...)
+│       ── pages/           Páginas (Inicio, Catalogo, Carrito, AdminProductos...)
+│       ── context/         Estado global: AuthContext y CarritoContext
+│       ── services/        Comunicación con la API y CRUD de productos
+│       ── data/            Datos iniciales del catálogo
+│       ── utils/           Funciones de formato
+─ enlace_repositorio.txt
+─ README.md
 ```
 
 ## Estándares de codificación aplicados
@@ -77,7 +77,6 @@ cd frontend
 npm install
 npm run dev
 ```
-Abrir http://localhost:5173
 
-> Nota: los usuarios del back-end se guardan en memoria, así que se borran al reiniciar Flask.
-> Los productos del panel de administración se guardan en el navegador (localStorage).
+
+
